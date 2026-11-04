@@ -64,6 +64,12 @@ redirect_from:
     <table class="news-table">
       <tbody>
         <tr>
+          <th scope="row">November, 2026</th>
+          <td>
+            Our technical report, <a href="https://arxiv.org/pdf/2611.04916">Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling</a>, was released on arXiv.
+          </td>
+        </tr>
+        <tr>
           <th scope="row">July, 2026</th>
           <td>
             One paper, <a href="https://arxiv.org/pdf/2607.28595">Beacon</a>, on improving reasoning-mode adaptiveness and achieving genuine tool-induced performance gains in agentic visual reasoning, was released on arXiv.
