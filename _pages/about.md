@@ -260,7 +260,8 @@ significant performance gains and theoretical guarantees.</div>
       <div>
         <div class="publication-title">Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling</div>
         <div class="publication-authors">
-          core contributor: <u>Qixun Wang</u>
+          Core contributor: <u>Qixun Wang</u><br>
+          <strong>Designed the reinforcement learning approach and contributed to data cleaning for Kling-MLLM 35A3B MoE.</strong>
         </div>
         <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
         <div class="publication-highlights">
