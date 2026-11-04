@@ -249,6 +249,31 @@ significant performance gains and theoretical guarantees.</div>
   <ol class="publications-list">
     <li class="publication-item">
       <div class="publication-media">
+        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2611.04916" aria-label="Read Behind Video Generation">
+          <img src="{{ '/images/publications/kling-understanding.png' | relative_url }}" alt="Overview of multimodal understanding across the Kling video generation pipeline" width="804" height="275" loading="lazy" decoding="async">
+        </a>
+        <div class="publication-badges publication-badges--report">
+          <span class="publication-badge preprint">arXiv 2026.11</span>
+          <span class="publication-badge technical-report">Technical Report</span>
+        </div>
+      </div>
+      <div>
+        <div class="publication-title">Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling</div>
+        <div class="publication-authors">
+          core contributor: <u>Qixun Wang</u>
+        </div>
+        <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
+        <div class="publication-highlights">
+          <div>• Share insights from Kling on multimodal understanding for video generation, covering captioning, prompt enhancement, text encoding, reward modeling, and automatic evaluation.</div>
+        </div>
+        <div class="publication-links">
+          <a href="https://arxiv.org/pdf/2611.04916">PDF</a>
+        </div>
+      </div>
+    </li>
+
+    <li class="publication-item">
+      <div class="publication-media">
         <a class="publication-thumbnail" href="https://arxiv.org/pdf/2607.28595" aria-label="Read Beacon">
           <img src="{{ '/images/publications/beacon.png' | relative_url }}" alt="Overview of Beacon for adaptive agentic visual reasoning" width="1710" height="846" loading="lazy" decoding="async">
         </a>
