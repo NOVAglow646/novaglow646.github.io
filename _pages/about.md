@@ -30,7 +30,7 @@ redirect_from:
       <a href="https://arxiv.org/pdf/2605.19342">SLVR</a>) and reasoning with visual tools
       (<a href="https://arxiv.org/pdf/2607.28595">Beacon</a>). Building on these capabilities, I explore
       MLLM applications in audio-video captioning and understanding (<a href="https://arxiv.org/pdf/2611.04916">Kling-MLLM</a>, <a href="https://arxiv.org/pdf/2611.03602">Reviso</a>, <a href="https://arxiv.org/pdf/2607.28509">RefCaptioner</a>), enhancing dynamic 3D world
-      generation through programming, assessing the authenticity of AI-generated videos
+      generation through programming (<a href="https://arxiv.org/abs/2611.26595">Coda-DaVinci</a>), assessing the authenticity of AI-generated videos
       (<a href="https://arxiv.org/pdf/2605.18984">Artifact-Bench</a>, <a href="https://arxiv.org/pdf/2610.30866">Verus-Insight</a>), and GUI agents
       (<a href="https://arxiv.org/abs/2608.04530">FocusMem</a>).
     </p>
@@ -255,6 +255,33 @@ significant performance gains and theoretical guarantees.</div>
   <ol class="publications-list">
     <li class="publication-item">
       <div class="publication-media">
+        <a class="publication-thumbnail" href="https://arxiv.org/abs/2611.26595" aria-label="Read Coda-DaVinci">
+          <img src="{{ '/images/publications/coda-davinci.png' | relative_url }}" alt="Overview of the Coda-DaVinci task-adaptive Code2Video framework" width="1474" height="674" loading="lazy" decoding="async">
+        </a>
+        <div class="publication-badges">
+          <span class="publication-badge preprint">arXiv 2026.11</span>
+        </div>
+      </div>
+      <div>
+        <div class="publication-title">Coda-DaVinci: Reimagining Video Generation with Code2Video</div>
+        <div class="publication-authors">
+          Yiyan Ji*, <u>Qixun Wang*</u>, Yang Shi*, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang,
+          Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, Yan He, Yushuo Guan, Zihao Wang,
+          Xianghua Ying, Shixuan Liu, Haotian Wang, Wenjing Yang, Zhaoxiang Zhang, Yuanxing Zhang,
+          Pengfei Wan, and Jiaheng Liu
+        </div>
+        <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
+        <div class="publication-highlights">
+          <div>• Propose a task-adaptive Code2Video framework that coordinates agent-authored 3D proxies, physics simulation, and proxy-grounded prompting for controllable video generation.</div>
+        </div>
+        <div class="publication-links">
+          <a href="https://arxiv.org/pdf/2611.26595">PDF</a>
+        </div>
+      </div>
+    </li>
+
+    <li class="publication-item">
+      <div class="publication-media">
         <a class="publication-thumbnail" href="https://arxiv.org/pdf/2611.04916" aria-label="Read Behind Video Generation">
           <img src="{{ '/images/publications/kling-understanding.png' | relative_url }}" alt="Overview of multimodal understanding across the Kling video generation pipeline" width="804" height="275" loading="lazy" decoding="async">
         </a>
@@ -278,6 +305,35 @@ significant performance gains and theoretical guarantees.</div>
         </div>
       </div>
     </li>
+
+  <li class="publication-item">
+      <div class="publication-media">
+        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2610.30866" aria-label="Read Verus-Insight">
+          <img src="{{ '/images/publications/verus.png' | relative_url }}" alt="Overview of Verus-Insight for explainable artifact detection in AI-generated videos" width="1682" height="742" loading="lazy" decoding="async">
+        </a>
+        <div class="publication-badges">
+          <span class="publication-badge preprint">arXiv 2026.10</span>
+        </div>
+      </div>
+      <div>
+        <div class="publication-title">
+          Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos
+        </div>
+        <div class="publication-authors">
+          Zhuoran Zhang*, Yang Shi*, <u>Qixun Wang*</u>, and a group of outstanding researchers
+        </div>
+        <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
+        <div class="publication-highlights">
+          <div>• Propose a MLLM with advanced fine-grained spatiotemporal artifact detection capabilities, achieving higher precision and recall across various artifact detection tasks for AI-generated videos.</div>
+        </div>
+        <div class="publication-links">
+          <a href="https://arxiv.org/pdf/2610.30866">PDF</a>
+          <a href="https://github.com/zhangzhuoran997997/Verus-Insight">Code</a>
+        </div>
+      </div>
+    </li>
+
+
 
     <li class="publication-item">
       <div class="publication-media">
@@ -334,32 +390,6 @@ significant performance gains and theoretical guarantees.</div>
       </div>
     </li>
 
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2610.30866" aria-label="Read Verus-Insight">
-          <img src="{{ '/images/publications/verus.png' | relative_url }}" alt="Overview of Verus-Insight for explainable artifact detection in AI-generated videos" width="1682" height="742" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge preprint">arXiv 2026.10</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">
-          Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos
-        </div>
-        <div class="publication-authors">
-          Zhuoran Zhang*, Yang Shi*, <u>Qixun Wang*</u>, and a group of outstanding researchers
-        </div>
-        <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
-        <div class="publication-highlights">
-          <div>• Propose a MLLM with advanced fine-grained spatiotemporal artifact detection capabilities, achieving higher precision and recall across various artifact detection tasks for AI-generated videos.</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2610.30866">PDF</a>
-          <a href="https://github.com/zhangzhuoran997997/Verus-Insight">Code</a>
-        </div>
-      </div>
-    </li>
   </ol>
 </section>
 
