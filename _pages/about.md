@@ -113,6 +113,33 @@ redirect_from:
   <ol class="publications-list">
     <li class="publication-item">
       <div class="publication-media">
+        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2605.19342" aria-label="Read Semantic-Enriched Latent Visual Reasoning">
+          <img src="{{ '/images/publications/SLVR2.png' | relative_url }}" alt="Overview of the semantic-enriched latent visual reasoning framework" width="1894" height="1300" loading="lazy" decoding="async">
+        </a>
+        <div class="publication-badges">
+          <span class="publication-badge">ICML 2026</span>
+        </div>
+      </div>
+      <div>
+        <div class="publication-title">Semantic-Enriched Latent Visual Reasoning</div>
+        <div class="publication-authors">
+          Tianrun Xu, Yue Sun, <u>Qixun Wang</u>, Jingyi Lu, Yuan Wang, Tianren Zhang, Longteng Guo,
+          Fengyun Rao, Jing Lyu, Feng Chen, and Jing Liu
+        </div>
+        <div class="publication-venue"><em>ICML</em> 2026</div>
+        <div class="publication-highlights">
+          <div>• Reveal and address the lack of semantic richness in latent embeddings learned by prior latent visual reasoning training paradigms.</div>
+        </div>
+        <div class="publication-links">
+          <a href="https://arxiv.org/pdf/2605.19342">PDF</a>
+          <a href="https://github.com/tinnel123666888/slvr">Code</a>
+        </div>
+      </div>
+    </li>
+
+
+    <li class="publication-item">
+      <div class="publication-media">
         <a class="publication-thumbnail" href="http://arxiv.org/abs/2511.21395" aria-label="Read Monet">
           <img src="{{ '/images/publications/Monet2.png' | relative_url }}" alt="Overview of the Monet latent visual reasoning framework" width="1182" height="601" loading="lazy" decoding="async">
         </a>
@@ -221,31 +248,7 @@ significant performance gains and theoretical guarantees.</div>
       </div>
     </li>
 
-   <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2605.19342" aria-label="Read Semantic-Enriched Latent Visual Reasoning">
-          <img src="{{ '/images/publications/SLVR2.png' | relative_url }}" alt="Overview of the semantic-enriched latent visual reasoning framework" width="1894" height="1300" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge">ICML 2026</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">Semantic-Enriched Latent Visual Reasoning</div>
-        <div class="publication-authors">
-          Tianrun Xu, Yue Sun, <u>Qixun Wang</u>, Jingyi Lu, Yuan Wang, Tianren Zhang, Longteng Guo,
-          Fengyun Rao, Jing Lyu, Feng Chen, and Jing Liu
-        </div>
-        <div class="publication-venue"><em>ICML</em> 2026</div>
-        <div class="publication-highlights">
-          <div>• Reveal and address the lack of semantic richness in latent embeddings learned by prior latent visual reasoning training paradigms.</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2605.19342">PDF</a>
-          <a href="https://github.com/tinnel123666888/slvr">Code</a>
-        </div>
-      </div>
-    </li>
+   
   </ol>
 </section>
 
