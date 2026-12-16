@@ -1,0 +1,190 @@
+topics:
+  mllm: Post training of MLLMs
+  ood: OOD Generalization
+  harness: Agent Harness
+  benchmarks: Benchmarks
+
+# The All view follows this order.
+papers:
+  - title: "Semantic-Enriched Latent Visual Reasoning"
+    topic: mllm
+    venue: ICML 2026
+    authors: >-
+      Tianrun Xu, Yue Sun, <u>Qixun Wang</u>, Jingyi Lu, Yuan Wang, Tianren Zhang, Longteng Guo,
+      Fengyun Rao, Jing Lyu, Feng Chen, and Jing Liu
+    image: SLVR2.png
+    alt: Overview of the semantic-enriched latent visual reasoning framework
+    width: 1894
+    height: 1300
+    pdf: https://arxiv.org/pdf/2605.19342
+    code: https://github.com/tinnel123666888/slvr
+    highlights:
+      - >-
+        Reveal and address the lack of semantic richness in latent embeddings learned by prior
+        latent visual reasoning training paradigms.
+
+  - title: "Monet: Reasoning in Latent Visual Space Beyond Images and Language"
+    topic: mllm
+    venue: CVPR 2026
+    authors: >-
+      <u>Qixun Wang</u>, Yang Shi, Yifei Wang, Yuanxing Zhang, Pengfei Wan, Kun Gai, Xianghua Ying,
+      and Yisen Wang
+    image: Monet2.png
+    alt: Overview of the Monet latent visual reasoning framework
+    width: 1182
+    height: 601
+    pdf: http://arxiv.org/abs/2511.21395
+    code: https://github.com/NOVAglow646/Monet
+    highlights:
+      - >-
+        Propose a new framework for multimodal latent reasoning, including dataset construction,
+        SFT, and RL algorithms, achieving significant improvements on both in-domain and OOD visual
+        reasoning benchmarks
+      - >-
+        200+ GitHub stars
+
+  - title: "Can In-context Learning Really Generalize to Out-of-distribution Tasks?"
+    topic: ood
+    venue: ICLR 2025
+    authors: >-
+      <u>Qixun Wang</u>, Yifei Wang, Xianghua Ying, and Yisen Wang
+    image: ICL-OOD2.png
+    alt: Illustration of in-context learning on out-of-distribution tasks
+    width: 1400
+    height: 344
+    pdf: https://openreview.net/pdf?id=INe4otjryz
+    code: https://github.com/NOVAglow646/ICL-OOD
+    highlights:
+      - >-
+        Reveal the capability boundary and algorithm selection mechanism of ICL on OOD tasks through
+        carefully designed experiments and theoretical analysis.
+
+  - title: "Dissecting the Failure of Invariant Learning on Graphs"
+    topic: ood
+    venue: NeurIPS 2024
+    authors: >-
+      <u>Qixun Wang</u>, Yifei Wang, Yisen Wang, and Xianghua Ying
+    image: GRAPH-OOD2.png
+    alt: Illustration of invariant learning on graphs
+    width: 2174
+    height: 820
+    pdf: https://arxiv.org/pdf/2411.02847
+    code: https://github.com/NOVAglow646/NeurIPS24-Invariant-Learning-on-Graphs
+    highlights:
+      - >-
+        Theoretically and empirically demonstrate the failure modes of classic invariant learning
+        approaches on graph data, and propose a new training objective with significant performance
+        gains and theoretical guarantees.
+
+  - title: "Improving Out-of-distribution Generalization by Adversarial Training with Structured Priors"
+    topic: ood
+    venue: NeurIPS 2022
+    distinction: Spotlight
+    authors: >-
+      <u>Qixun Wang*</u>, Yifei Wang*, Hong Zhu, and Yisen Wang
+    image: AT-OOD2.png
+    alt: Overview of adversarial training with structured priors
+    width: 1360
+    height: 754
+    pdf: https://arxiv.org/pdf/2210.06807
+    code: https://github.com/NOVAglow646/NIPS22-MAT-and-LDAT-for-OOD
+    highlights:
+      - >-
+        Propose a simple yet effective low-rank adversarial training strategy that improves the OOD
+        generalization of visual recognition models.
+
+  - title: "Coda-DaVinci: Reimagining Video Generation with Code2Video"
+    topic: harness
+    venue: arXiv 2026.11
+    preprint: true
+    authors: >-
+      Yiyan Ji*, <u>Qixun Wang*</u>, Yang Shi*, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang,
+      Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, Yan He, Yushuo Guan, Zihao Wang,
+      Xianghua Ying, Shixuan Liu, Haotian Wang, Wenjing Yang, Zhaoxiang Zhang, Yuanxing Zhang,
+      Pengfei Wan, and Jiaheng Liu
+    image: coda-davinci.png
+    alt: Overview of the Coda-DaVinci task-adaptive Code2Video framework
+    width: 1474
+    height: 674
+    pdf: https://arxiv.org/pdf/2611.26595
+    url: https://arxiv.org/abs/2611.26595
+    highlights:
+      - >-
+        Propose a task-adaptive Code2Video framework that coordinates agent-authored 3D proxies,
+        physics simulation, and proxy-grounded prompting for controllable video generation.
+
+  - title: "Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling"
+    topic: mllm
+    venue: arXiv 2026.11
+    preprint: true
+    distinction: Technical Report
+    authors: >-
+      Contributor: <u>Qixun Wang</u><br> <strong>Designed the reinforcement learning approach and
+      contributed to data cleaning for Kling-MLLM 35A3B MoE.</strong>
+    image: kling-understanding.png
+    alt: Overview of multimodal understanding across the Kling video generation pipeline
+    width: 804
+    height: 275
+    pdf: https://arxiv.org/pdf/2611.04916
+    highlights:
+      - >-
+        Share insights from Kling on multimodal understanding for video generation, covering
+        captioning, prompt enhancement, text encoding, reward modeling, and automatic evaluation.
+
+  - title: "Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos"
+    topic: mllm
+    venue: arXiv 2026.10
+    preprint: true
+    authors: >-
+      Zhuoran Zhang*, Yang Shi*, <u>Qixun Wang*</u>, and a group of outstanding researchers
+    image: verus.png
+    alt: Overview of Verus-Insight for explainable artifact detection in AI-generated videos
+    width: 1682
+    height: 742
+    pdf: https://arxiv.org/pdf/2610.30866
+    code: https://github.com/zhangzhuoran997997/Verus-Insight
+    highlights:
+      - >-
+        Propose a MLLM with advanced fine-grained spatiotemporal artifact detection capabilities,
+        achieving higher precision and recall across various artifact detection tasks for
+        AI-generated videos.
+
+  - title: "Beacon: Knowing When and Why to Perform Agentic Visual Reasoning"
+    topic: mllm
+    venue: arXiv 2026.07
+    preprint: true
+    authors: >-
+      <u>Qixun Wang</u>*, Yang Shi*, Letian Cheng, Zhuoran Zhang, Yan He, Yuqi Tang, Qi Zhang,
+      Xinlei Yu, Ruizhe Chen, Tianrun Xu, Yuanxing Zhang, Pengfei Wan, Haotian Wang, Xianghua Ying
+    image: beacon.png
+    alt: Overview of Beacon for adaptive agentic visual reasoning
+    width: 1710
+    height: 846
+    pdf: https://arxiv.org/pdf/2607.28595
+    code: https://github.com/NOVAglow646/Beacon
+    highlights:
+      - >-
+        Conduct a comprehensive analysis of reasoning-mode adaptiveness and tool-induced performance
+        changes in existing agentic visual reasoning models.
+      - >-
+        Propose a novel training recipe that achieves state-of-the-art or competitive performance
+        across 13 visual reasoning benchmarks, while improving reasoning-mode adaptiveness and
+        delivering genuine tool-induced performance gains.
+
+  - title: "Artifact-Bench: Evaluating MLLMs on Detecting and Assessing the Artifacts of AI-Generated Videos"
+    topic: benchmarks
+    venue: arXiv 2026.05
+    preprint: true
+    authors: >-
+      Yuqi Tang*, Yang Shi*, Zhuoran Zhang*, <u>Qixun Wang*</u>, and a group of outstanding
+      researchers
+    image: artifact_taxonomy.png
+    alt: Taxonomy of AI-generated video artifacts in Artifact-Bench
+    width: 2054
+    height: 1230
+    pdf: https://arxiv.org/pdf/2605.18984
+    code: https://github.com/FrankYang-17/Artifact-Bench
+    highlights:
+      - >-
+        Propose a comprehensive benchmark for evaluating MLLMs’ ability to detect and analyze
+        artifacts in AI-generated videos

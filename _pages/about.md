@@ -104,295 +104,68 @@ redirect_from:
   </div>
 </section>
 
-<section id="publications">
-  <h2>
-   Selected Published Papers
-    <span class="section-note">(<a href="https://scholar.google.com/citations?user=a_dDoucAAAAJ&amp;hl=en">see full publication</a>)</span>
-  </h2>
+{% assign publications = site.data.selected_publications %}
+<section id="publications" aria-labelledby="publications-title">
+  <div class="publications-heading">
+    <h2 id="publications-title">Selected Publications</h2>
+    <a href="https://scholar.google.com/citations?user=a_dDoucAAAAJ&amp;hl=en">
+      Google Scholar<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"></path></svg>
+    </a>
+  </div>
+
+  <div class="publication-filters" role="group" aria-label="Filter by research area" hidden>
+    <button type="button" data-filter="all" aria-pressed="true">All <span>{{ publications.papers.size }}</span></button>
+    {% for topic in publications.topics %}
+      {% assign count = publications.papers | where: "topic", topic[0] | size %}
+      <button type="button" data-filter="{{ topic[0] }}" aria-pressed="false">{{ topic[1] }} <span>{{ count }}</span></button>
+    {% endfor %}
+  </div>
 
   <ol class="publications-list">
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2605.19342" aria-label="Read Semantic-Enriched Latent Visual Reasoning">
-          <img src="{{ '/images/publications/SLVR2.png' | relative_url }}" alt="Overview of the semantic-enriched latent visual reasoning framework" width="1894" height="1300" loading="lazy" decoding="async">
+    {% assign first_preprint = publications.papers | where: "preprint", true | first %}
+    {% for paper in publications.papers %}
+      <li class="publication-item" data-topic="{{ paper.topic }}"{% if paper == first_preprint %} id="preprints"{% endif %}>
+        <a class="publication-thumbnail" href="{{ paper.url | default: paper.pdf | escape }}" aria-label="Read {{ paper.title | escape }}">
+          <img src="{{ paper.image | prepend: '/images/publications/' | relative_url }}" alt="{{ paper.alt | escape }}"
+               width="{{ paper.width }}" height="{{ paper.height }}" loading="lazy" decoding="async">
         </a>
-        <div class="publication-badges">
-          <span class="publication-badge">ICML 2026</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">Semantic-Enriched Latent Visual Reasoning</div>
-        <div class="publication-authors">
-          Tianrun Xu, Yue Sun, <u>Qixun Wang</u>, Jingyi Lu, Yuan Wang, Tianren Zhang, Longteng Guo,
-          Fengyun Rao, Jing Lyu, Feng Chen, and Jing Liu
-        </div>
-        <div class="publication-venue"><em>ICML</em> 2026</div>
-        <div class="publication-highlights">
-          <div>• Reveal and address the lack of semantic richness in latent embeddings learned by prior latent visual reasoning training paradigms.</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2605.19342">PDF</a>
-          <a href="https://github.com/tinnel123666888/slvr">Code</a>
-        </div>
-      </div>
-    </li>
-
-
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="http://arxiv.org/abs/2511.21395" aria-label="Read Monet">
-          <img src="{{ '/images/publications/Monet2.png' | relative_url }}" alt="Overview of the Monet latent visual reasoning framework" width="1182" height="601" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge">CVPR 2026</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">Monet: Reasoning in Latent Visual Space Beyond Images and Language</div>
-        <div class="publication-authors">
-          <u>Qixun Wang</u>, Yang Shi, Yifei Wang, Yuanxing Zhang, Pengfei Wan, Kun Gai,
-          Xianghua Ying, and Yisen Wang
-        </div>
-        <div class="publication-venue"><em>CVPR</em> 2026</div>
-        <div class="publication-highlights">
-          <div>
-            • Propose a new framework for multimodal latent reasoning, including dataset construction,
-            SFT, and RL algorithms, achieving significant improvements on both in-domain and OOD visual
-            reasoning benchmarks
+        <div class="publication-body">
+          <div class="publication-badges">
+            <span class="publication-badge{% if paper.preprint %} preprint{% endif %}">{{ paper.venue }}</span>
+            {% if paper.distinction %}
+              <span class="publication-badge {{ paper.distinction | slugify }}">{{ paper.distinction }}</span>
+            {% endif %}
+            <span class="publication-topic">{{ publications.topics[paper.topic] }}</span>
           </div>
-          <div>• 200+ GitHub stars</div>
-        </div>
-        <div class="publication-links">
-          <a href="http://arxiv.org/abs/2511.21395">PDF</a>
-          <a href="https://github.com/NOVAglow646/Monet">Code</a>
-        </div>
-      </div>
-    </li>
-
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://openreview.net/pdf?id=INe4otjryz" aria-label="Read ICL-OOD">
-          <img src="{{ '/images/publications/ICL-OOD2.png' | relative_url }}" alt="Illustration of in-context learning on out-of-distribution tasks" width="1400" height="344" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge">ICLR 2025</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">Can In-context Learning Really Generalize to Out-of-distribution Tasks?</div>
-        <div class="publication-authors">
-          <u>Qixun Wang</u>, Yifei Wang, Xianghua Ying, and Yisen Wang
-        </div>
-        <div class="publication-venue"><em>ICLR</em> 2025</div>
-        <div class="publication-highlights">
-          <div>• Reveal the capability boundary and algorithm selection mechanism of ICL on OOD tasks through carefully designed experiments and theoretical analysis.</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://openreview.net/pdf?id=INe4otjryz">PDF</a>
-          <a href="https://github.com/NOVAglow646/ICL-OOD">Code</a>
-        </div>
-      </div>
-    </li>
-
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2411.02847" aria-label="Read Dissecting the Failure of Invariant Learning on Graphs">
-          <img src="{{ '/images/publications/GRAPH-OOD2.png' | relative_url }}" alt="Illustration of invariant learning on graphs" width="2174" height="820" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge">NeurIPS 2024</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">Dissecting the Failure of Invariant Learning on Graphs</div>
-        <div class="publication-authors">
-          <u>Qixun Wang</u>, Yifei Wang, Yisen Wang, and Xianghua Ying
-        </div>
-        <div class="publication-venue"><em>NeurIPS</em> 2024</div>
-        <div class="publication-highlights">
-          <div>• Theoretically and empirically demonstrate the failure modes of classic invariant learning approaches on graph data, and propose a new training objective with
-significant performance gains and theoretical guarantees.</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2411.02847">PDF</a>
-          <a href="https://github.com/NOVAglow646/NeurIPS24-Invariant-Learning-on-Graphs">Code</a>
-        </div>
-      </div>
-    </li>
-
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2210.06807" aria-label="Read Improving Out-of-distribution Generalization by Adversarial Training with Structured Priors">
-          <img src="{{ '/images/publications/AT-OOD2.png' | relative_url }}" alt="Overview of adversarial training with structured priors" width="1360" height="754" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge">NeurIPS 2022</span>
-          <span class="publication-badge spotlight">Spotlight</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">
-          Improving Out-of-distribution Generalization by Adversarial Training with Structured Priors
-        </div>
-        <div class="publication-authors">
-          <u>Qixun Wang*</u>, Yifei Wang*, Hong Zhu, and Yisen Wang
-        </div>
-        <div class="publication-venue"><em>NeurIPS</em> 2022</div>
-        <div class="publication-highlights">
-          <div>• Propose a simple yet effective low-rank adversarial training strategy that improves the OOD generalization of visual recognition models.</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2210.06807">PDF</a>
-          <a href="https://github.com/NOVAglow646/NIPS22-MAT-and-LDAT-for-OOD">Code</a>
-        </div>
-      </div>
-    </li>
-
-   
-  </ol>
-</section>
-
-<section id="preprints">
-  <h2>Selected Preprints</h2>
-
-  <ol class="publications-list">
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/abs/2611.26595" aria-label="Read Coda-DaVinci">
-          <img src="{{ '/images/publications/coda-davinci.png' | relative_url }}" alt="Overview of the Coda-DaVinci task-adaptive Code2Video framework" width="1474" height="674" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge preprint">arXiv 2026.11</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">Coda-DaVinci: Reimagining Video Generation with Code2Video</div>
-        <div class="publication-authors">
-          Yiyan Ji*, <u>Qixun Wang*</u>, Yang Shi*, Zhuoran Zhang, Yifan Xu, Tengfei Liu, Yuqi Tang,
-          Xiaohan Zhang, Shujie Li, Jiafu Tang, Xuanyu Zhu, Xinyu Liu, Yan He, Yushuo Guan, Zihao Wang,
-          Xianghua Ying, Shixuan Liu, Haotian Wang, Wenjing Yang, Zhaoxiang Zhang, Yuanxing Zhang,
-          Pengfei Wan, and Jiaheng Liu
-        </div>
-        <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
-        <div class="publication-highlights">
-          <div>• Propose a task-adaptive Code2Video framework that coordinates agent-authored 3D proxies, physics simulation, and proxy-grounded prompting for controllable video generation.</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2611.26595">PDF</a>
-        </div>
-      </div>
-    </li>
-
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2611.04916" aria-label="Read Behind Video Generation">
-          <img src="{{ '/images/publications/kling-understanding.png' | relative_url }}" alt="Overview of multimodal understanding across the Kling video generation pipeline" width="804" height="275" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges publication-badges--report">
-          <span class="publication-badge preprint">arXiv 2026.11</span>
-          <span class="publication-badge technical-report">Technical Report</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling</div>
-        <div class="publication-authors">
-          Contributor: <u>Qixun Wang</u><br>
-          <strong>Designed the reinforcement learning approach and contributed to data cleaning for Kling-MLLM 35A3B MoE.</strong>
-        </div>
-        <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
-        <div class="publication-highlights">
-          <div>• Share insights from Kling on multimodal understanding for video generation, covering captioning, prompt enhancement, text encoding, reward modeling, and automatic evaluation.</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2611.04916">PDF</a>
-        </div>
-      </div>
-    </li>
-
-  <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2610.30866" aria-label="Read Verus-Insight">
-          <img src="{{ '/images/publications/verus.png' | relative_url }}" alt="Overview of Verus-Insight for explainable artifact detection in AI-generated videos" width="1682" height="742" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge preprint">arXiv 2026.10</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">
-          Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos
-        </div>
-        <div class="publication-authors">
-          Zhuoran Zhang*, Yang Shi*, <u>Qixun Wang*</u>, and a group of outstanding researchers
-        </div>
-        <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
-        <div class="publication-highlights">
-          <div>• Propose a MLLM with advanced fine-grained spatiotemporal artifact detection capabilities, achieving higher precision and recall across various artifact detection tasks for AI-generated videos.</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2610.30866">PDF</a>
-          <a href="https://github.com/zhangzhuoran997997/Verus-Insight">Code</a>
-        </div>
-      </div>
-    </li>
-
-
-
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2607.28595" aria-label="Read Beacon">
-          <img src="{{ '/images/publications/beacon.png' | relative_url }}" alt="Overview of Beacon for adaptive agentic visual reasoning" width="1710" height="846" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge preprint">arXiv 2026.07</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">Beacon: Knowing When and Why to Perform Agentic Visual Reasoning</div>
-        <div class="publication-authors">
-          <u>Qixun Wang</u>*, Yang Shi*, Letian Cheng, Zhuoran Zhang, Yan He, Yuqi Tang, Qi Zhang, Xinlei Yu, Ruizhe Chen, Tianrun Xu, Yuanxing Zhang, Pengfei Wan, Haotian Wang, Xianghua Ying
-        </div>
-        <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
-        <div class="publication-highlights">
-          <div>
-            • Conduct a comprehensive analysis of reasoning-mode adaptiveness and tool-induced performance changes in existing agentic visual reasoning models.
+          <h3 class="publication-title"><a href="{{ paper.pdf | escape }}">{{ paper.title | escape }}</a></h3>
+          <div class="publication-authors">{{ paper.authors }}</div>
+          <div class="publication-links">
+            <a href="{{ paper.pdf | escape }}">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-7-7Z M13 2v7h7M8 13h8m-8 4h6"></path></svg>
+              PDF
+            </a>
+            {% if paper.code %}
+              <a href="{{ paper.code | escape }}">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6.5 6.5-5 5.5 5 5.5M17.5 6.5l5 5.5-5 5.5M14 3 10 21"></path></svg>
+                Code
+              </a>
+            {% endif %}
+            {% if paper.highlights %}
+              <button type="button" aria-expanded="false" aria-controls="highlights-{{ forloop.index }}" hidden>
+                Highlights <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"></path></svg>
+              </button>
+            {% endif %}
           </div>
-          <div>• Propose a novel training recipe that achieves state-of-the-art or competitive performance across 13 visual reasoning benchmarks, while improving reasoning-mode adaptiveness and delivering genuine tool-induced performance gains.</div>
+          {% if paper.highlights %}
+            <ul class="publication-highlights" id="highlights-{{ forloop.index }}">
+              {% for highlight in paper.highlights %}
+                <li>{{ highlight | escape }}</li>
+              {% endfor %}
+            </ul>
+          {% endif %}
         </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2607.28595">PDF</a>
-          <a href="https://github.com/NOVAglow646/Beacon">Code</a>
-        </div>
-      </div>
-    </li>
-
-    <li class="publication-item">
-      <div class="publication-media">
-        <a class="publication-thumbnail" href="https://arxiv.org/pdf/2605.18984" aria-label="Read Artifact-Bench">
-          <img src="{{ '/images/publications/artifact_taxonomy.png' | relative_url }}" alt="Taxonomy of AI-generated video artifacts in Artifact-Bench" width="2054" height="1230" loading="lazy" decoding="async">
-        </a>
-        <div class="publication-badges">
-          <span class="publication-badge preprint">arXiv 2026.05</span>
-        </div>
-      </div>
-      <div>
-        <div class="publication-title">
-          Artifact-Bench: Evaluating MLLMs on Detecting and Assessing the Artifacts of AI-Generated Videos
-        </div>
-        <div class="publication-authors">
-          Yuqi Tang*, Yang Shi*, Zhuoran Zhang*, <u>Qixun Wang*</u>, and a group of outstanding researchers
-        </div>
-        <div class="publication-venue"><em>arXiv preprint</em> 2026</div>
-        <div class="publication-highlights">
-          <div>• Propose a comprehensive benchmark for evaluating MLLMs’ ability to detect and analyze artifacts in AI-generated videos</div>
-        </div>
-        <div class="publication-links">
-          <a href="https://arxiv.org/pdf/2605.18984">PDF</a>
-          <a href="https://github.com/FrankYang-17/Artifact-Bench">Code</a>
-        </div>
-      </div>
-    </li>
-
+      </li>
+    {% endfor %}
   </ol>
 </section>
 
