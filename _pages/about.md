@@ -64,6 +64,10 @@ redirect_from:
     <table class="news-table">
       <tbody>
         <tr>
+          <th scope="row">December, 2026</th>
+          <td>Two papers were accepted to ICLR 2027.</td>
+        </tr>
+        <tr>
           <th scope="row">November, 2026</th>
           <td>
             Our technical report, <a href="https://arxiv.org/pdf/2611.04916">Behind Video Generation: Observations and Insights on Multimodal Understanding from Kling</a>, was released on arXiv.

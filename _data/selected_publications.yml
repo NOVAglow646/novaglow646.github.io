@@ -6,6 +6,40 @@ topics:
 
 # The All view follows this order.
 papers:
+  - title: "Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos"
+    topic: mllm
+    venue: ICLR 2027
+    authors: >-
+      Zhuoran Zhang*, Yang Shi*, <u>Qixun Wang*</u>, and a group of outstanding researchers
+    image: verus.png
+    alt: Overview of Verus-Insight for explainable artifact detection in AI-generated videos
+    width: 1682
+    height: 742
+    pdf: https://arxiv.org/pdf/2610.30866
+    code: https://github.com/zhangzhuoran997997/Verus-Insight
+    highlights:
+      - >-
+        Propose a MLLM with advanced fine-grained spatiotemporal artifact detection capabilities,
+        achieving higher precision and recall across various artifact detection tasks for
+        AI-generated videos.
+
+  - title: "Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space"
+    topic: mllm
+    venue: ICLR 2027
+    authors: >-
+      Tianrun Xu, <u>Qixun Wang</u>, Yue Sun, Yuan Wang, Fengyun Rao, Jing Lyu, Yifan Sun,
+      Jing Liu, and Feng Chen
+    image: fmlr.png
+    alt: Comparison of image cropping, latent visual reconstruction, and Fused Multi-Latent Reasoning
+    width: 2200
+    height: 926
+    pdf: https://arxiv.org/pdf/2612.07173
+    code: https://github.com/tinnel123666888/FMLR
+    highlights:
+      - >-
+        FMLR distills each reasoning step and the image region it refers to into a single latent
+        representation. MSL-GRPO trains the model to decide when it has enough evidence to answer.
+
   - title: "Semantic-Enriched Latent Visual Reasoning"
     topic: mllm
     venue: ICML 2026
@@ -130,24 +164,6 @@ papers:
       - >-
         Share insights from Kling on multimodal understanding for video generation, covering
         captioning, prompt enhancement, text encoding, reward modeling, and automatic evaluation.
-
-  - title: "Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos"
-    topic: mllm
-    venue: arXiv 2026.10
-    preprint: true
-    authors: >-
-      Zhuoran Zhang*, Yang Shi*, <u>Qixun Wang*</u>, and a group of outstanding researchers
-    image: verus.png
-    alt: Overview of Verus-Insight for explainable artifact detection in AI-generated videos
-    width: 1682
-    height: 742
-    pdf: https://arxiv.org/pdf/2610.30866
-    code: https://github.com/zhangzhuoran997997/Verus-Insight
-    highlights:
-      - >-
-        Propose a MLLM with advanced fine-grained spatiotemporal artifact detection capabilities,
-        achieving higher precision and recall across various artifact detection tasks for
-        AI-generated videos.
 
   - title: "Beacon: Knowing When and Why to Perform Agentic Visual Reasoning"
     topic: mllm
