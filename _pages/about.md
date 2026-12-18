@@ -65,7 +65,10 @@ redirect_from:
       <tbody>
         <tr>
           <th scope="row">December, 2026</th>
-          <td>Two papers were accepted to ICLR 2027.</td>
+          <td>
+            Two papers (<a href="https://arxiv.org/pdf/2612.07173">latent visual reasoning</a> &amp;
+            <a href="https://arxiv.org/pdf/2610.30866">AI video detection</a>) were accepted to ICLR 2027.
+          </td>
         </tr>
         <tr>
           <th scope="row">November, 2026</th>
