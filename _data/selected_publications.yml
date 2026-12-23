@@ -1,5 +1,5 @@
 topics:
-  mllm: Post training of MLLMs
+  mllm: Post Training of MLLMs
   ood: OOD Generalization
   harness: Agent Harness
   benchmarks: Benchmarks
@@ -69,6 +69,7 @@ papers:
     height: 601
     pdf: http://arxiv.org/abs/2511.21395
     code: https://github.com/NOVAglow646/Monet
+    jiqizhixin: https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651029195&idx=3&sn=70aac86fca04a898838192b56c6e9a4d
     highlights:
       - >-
         Propose a new framework for multimodal latent reasoning, including dataset construction,
@@ -128,6 +129,7 @@ papers:
         generalization of visual recognition models.
 
   - title: "Coda-DaVinci: Reimagining Video Generation with Code2Video"
+    id: coda-davinci
     topic: harness
     venue: arXiv 2026.11
     preprint: true
@@ -142,6 +144,7 @@ papers:
     height: 674
     pdf: https://arxiv.org/pdf/2611.26595
     url: https://arxiv.org/abs/2611.26595
+    jiqizhixin: https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076391&idx=2&sn=d8d9b0dccf494303332c9897469ebea2
     highlights:
       - >-
         Propose a task-adaptive Code2Video framework that coordinates agent-authored 3D proxies,

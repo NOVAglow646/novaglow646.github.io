@@ -4,11 +4,14 @@ permalink: /
 title: "Qixun Wang (王启迅)"
 author_profile: false
 classes: wide
+coda_url: https://github.com/FrankYang-17/Coda
 redirect_from:
   - /about/
   - /about.html
 ---
 
+{% assign publications = site.data.selected_publications %}
+{% assign davinci = publications.papers | where: "id", "coda-davinci" | first %}
 <section id="about">
   <h1><strong>Qixun</strong> Wang <span lang="zh">王启迅</span></h1>
 
@@ -27,12 +30,20 @@ redirect_from:
       models (MLLMs)</strong> and their downstream applications. I am particularly interested in post-training
       methods that strengthen perception and reasoning, including reasoning in latent space
       (<a href="https://arxiv.org/abs/2511.21395">Monet</a>,
-      <a href="https://arxiv.org/pdf/2605.19342">SLVR</a>) and reasoning with visual tools
-      (<a href="https://arxiv.org/pdf/2607.28595">Beacon</a>). Building on these capabilities, I explore
-      MLLM applications in audio-video captioning and understanding (<a href="https://arxiv.org/pdf/2611.04916">Kling-MLLM</a>, <a href="https://arxiv.org/pdf/2611.03602">Reviso</a>, <a href="https://arxiv.org/pdf/2607.28509">RefCaptioner</a>), enhancing dynamic 3D world
-      generation through programming (<a href="https://arxiv.org/abs/2611.26595">Coda-DaVinci</a>), assessing the authenticity of AI-generated videos
-      (<a href="https://arxiv.org/pdf/2605.18984">Artifact-Bench</a>, <a href="https://arxiv.org/pdf/2610.30866">Verus-Insight</a>), and GUI agents
-      (<a href="https://arxiv.org/abs/2608.04530">FocusMem</a>).
+      <a href="https://arxiv.org/pdf/2605.19342">SLVR</a>,
+      <a href="https://arxiv.org/pdf/2612.07173">FMLR</a>) and reasoning with visual tools
+      (<a href="https://arxiv.org/pdf/2607.28595">Beacon</a>). I also apply MLLMs to audio-video
+      captioning and understanding (<a href="https://arxiv.org/pdf/2611.04916">Kling-MLLM</a>,
+      <a href="https://arxiv.org/pdf/2611.03602">Reviso</a>, <a href="https://arxiv.org/pdf/2607.28509">RefCaptioner</a>)
+      and to detecting AI-generated videos
+      (<a href="https://arxiv.org/pdf/2605.18984">Artifact-Bench</a>, <a href="https://arxiv.org/pdf/2610.30866">Verus-Insight</a>).
+    </p>
+
+    <p>
+      At <strong>Kling AI</strong>, I currently work on code-driven multimodal generation and content creation.
+      I have been deeply involved in <a href="{{ page.coda_url }}">Coda</a> (Code-Driven Video Generation Artist),
+      where we are developing a new paradigm for video generation. In <a href="{{ davinci.url }}">Coda-DaVinci</a>,
+      for example, we use code to build and animate 3D scenes that guide a video generation model.
     </p>
 
     <p>
@@ -68,6 +79,19 @@ redirect_from:
           <td>
             Two papers (<a href="https://arxiv.org/pdf/2612.07173">latent visual reasoning</a> &amp;
             <a href="https://arxiv.org/pdf/2610.30866">AI video detection</a>) were accepted to ICLR 2027.
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">November, 2026</th>
+          <td>
+            Our paper <a href="{{ davinci.url }}">{{ davinci.title | escape }}</a> appeared on arXiv
+            and was featured on WeChat by <a href="{{ davinci.jiqizhixin | escape }}" lang="zh">机器之心</a>.
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">November, 2026</th>
+          <td>
+            We released the <a href="{{ page.coda_url }}">Coda</a> repository on GitHub.
           </td>
         </tr>
         <tr>
@@ -111,7 +135,6 @@ redirect_from:
   </div>
 </section>
 
-{% assign publications = site.data.selected_publications %}
 <section id="publications" aria-labelledby="publications-title">
   <div class="publications-heading">
     <h2 id="publications-title">Selected Publications</h2>
@@ -155,6 +178,12 @@ redirect_from:
               <a href="{{ paper.code | escape }}">
                 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m6.5 6.5-5 5.5 5 5.5M17.5 6.5l5 5.5-5 5.5M14 3 10 21"></path></svg>
                 Code
+              </a>
+            {% endif %}
+            {% if paper.jiqizhixin %}
+              <a href="{{ paper.jiqizhixin | escape }}" lang="zh">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 21h14a2 2 0 0 0 2-2V7h-4M5 21a2 2 0 0 1-2-2V3h14v16a2 2 0 0 0 2 2M7 8h6M7 12h6M7 16h4"></path></svg>
+                机器之心
               </a>
             {% endif %}
             {% if paper.highlights %}
